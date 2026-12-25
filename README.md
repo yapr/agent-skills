@@ -4,7 +4,7 @@
 
 ## 状態と導入
 
-2026-11-07時点で、下の5種類がmainにマージ済みです。配置は `skills/<skill-name>/SKILL.md` です。
+2026-11-07時点の5種類に加え、dashboard-templateの試作を用意しています。配置は `skills/<skill-name>/SKILL.md` です。
 導入前に対象Skillとライセンスの状態を確認し、プロジェクト内で実行してください。
 
 ```sh
@@ -36,6 +36,7 @@ PR時点の検証記録は次のとおりです。今回の状態整理で再実
 | [activity-report](skills/activity-report/SKILL.md) | GitHubの作業報告・年表を図解し、確認後にSlackへ送る。[導入手順](skills/activity-report/README.md) |
 | [ship-project](skills/ship-project/SKILL.md) | リリース前の根拠と残件を整理する。公開操作はしない。 |
 | [plan-roadmap](skills/plan-roadmap/SKILL.md) | ヒアリングからゴールへの道筋を作り、調査Issue・SMARTなサブIssueと依存関係に落とす。[ローカルで試す手順](skills/plan-roadmap/README.md) |
+| [dashboard-template](skills/dashboard-template/SKILL.md) | 定義済みの日別JSONから、外部通信なしで週次ダッシュボードHTMLを作る（試作）。 |
 
 `plan-roadmap` は、例えば「〇〇を実現する道筋を相談しながら作り、GitHubの親IssueとサブIssueの案にして」と依頼できます。まず目的と制約を確認し、未決定の方向性は調査Issueへ分けます。[架空の分解例](skills/plan-roadmap/references/example.md)と[確認ケース](tests/plan-roadmap.md)もあります。
 
